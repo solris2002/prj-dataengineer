@@ -1,0 +1,7 @@
+pandas
+requests
+duckdb
+sqlalchemy
+apache-airflow
+python-dotenv
+streamlit
